@@ -9,7 +9,8 @@
   "plan_name",
   "price",
   "duration_days",
-  "description"
+  "description",
+  "apps"
  ],
  "fields": [
   {
@@ -37,12 +38,17 @@
    "fieldname": "description",
    "fieldtype": "Small Text",
    "label": "Description"
+  },
+  {
+   "fieldname": "apps",
+   "fieldtype": "Data",
+   "label": "Apps"
   }
  ],
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2025-06-02 10:45:50.322252",
+ "modified": "2025-06-10 12:06:26.568667",
  "modified_by": "Administrator",
  "module": "Saas",
  "name": "All Subscription Plans",

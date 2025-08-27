@@ -242,13 +242,4 @@ app_license = "mit"
 # 	"Logging DocType Name": 30  # days to retain logs
 # }
 
-# fixtures = [
-#     "Custom Field",
-#     "Property Setter",
-#     "Wallet",
-#     "My Subscription",
-#     "All Subscription Plans",
-#     "Wallet Transaction"
-# ]
-
 
